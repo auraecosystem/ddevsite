@@ -1,0 +1,10 @@
+#!/bin/bash
+brew install user/repository/formula
+brew install --cask user/repository/cask
+# or
+brew tap user/repository
+brew trust --formula user/repository/formula
+brew install formula
+brew tap user/repository
+brew trust user/repository
+brew install formula
